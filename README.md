@@ -19,4 +19,4 @@ Técnico de soporte IT y especialista en plataformas de recambio de automoción,
 
 ### Dónde encontrarme
 
-🌐 Portfolio: [salteador-dotcom.github.io](https://salteador-dotcom.github.io)
+🌐 Portfolio: [erictorres-it.github.io](https://erictorres-it.github.io)
