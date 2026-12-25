@@ -1,0 +1,22 @@
+# Hola, soy Eric 👋
+
+Técnico de soporte IT y especialista en plataformas de recambio de automoción, desde Tenerife.
+
+- 🔧 Soporte IT y plataformas B2B en **Auteide S.A.** (grupo AD Parts) desde 2007
+- 🎓 Estudiando el **CFGS ASIR** (Administración de Sistemas Informáticos en Red)
+- 🐧 Me gustan el hardware, Linux y montar servidores en casa
+- 🏁 Fuera del trabajo: motores Opel, enduro y sim racing
+
+### Herramientas
+
+![Windows](https://img.shields.io/badge/Windows-0078D4?style=flat&logo=windows&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black)
+![Arch Linux](https://img.shields.io/badge/CachyOS-1793D1?style=flat&logo=archlinux&logoColor=white)
+![VirtualBox](https://img.shields.io/badge/VirtualBox-183A61?style=flat&logo=virtualbox&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat&logo=visualstudiocode&logoColor=white)
+
+### Dónde encontrarme
+
+🌐 Portfolio: [salteador-dotcom.github.io](https://salteador-dotcom.github.io)
