@@ -24,4 +24,5 @@ Técnico de soporte IT y especialista en plataformas de recambio de automoción,
 
 ### Dónde encontrarme
 
-🌐 Portfolio: [erictorres-it.github.io](https://erictorres-it.github.io)
+🌐 Portfolio: [erictorres-it.github.io](https://erictorres-it.github.io)  
+💼 LinkedIn: [eric-torres](https://www.linkedin.com/in/eric-torres-10b11a356/)
