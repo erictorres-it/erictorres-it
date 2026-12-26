@@ -4,7 +4,7 @@ Técnico de soporte IT y especialista en plataformas de recambio de automoción,
 
 - 🔧 Soporte IT y plataformas B2B en **Auteide S.A.** (grupo AD Parts) desde 2007
 - 🎓 Estudiando el **CFGS ASIR** (Administración de Sistemas Informáticos en Red)
-- 📱 Ahora mismo trabajando en una app para iPhone
+- 📱 Actualmente desarrollando una app para iOS
 - 🐧 Me gustan el hardware, Linux y montar servidores en casa
 - 🏁 Fuera del trabajo: motores Opel, enduro y sim racing
 
